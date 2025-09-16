@@ -1,0 +1,64 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  color: #fff;
+  font-family: roboto;
+  background-color: #242424;
+  font-family: Amatic SC;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #242424;
+  box-shadow: 0 0 20px 5px #1b1b1b;
+  height: 70vh;
+  width: 150vh;
+  border-radius: 10px;
+}
+
+/* first content */
+.first-content{
+  display: flex;
+  flex-direction: column;
+  text-align: start;
+  padding-right: 2em;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+}
+/* final first content */
+
+/* second content */
+
+.second-content {
+  flex: 1;
+  border-left: 2px solid #fff; /* define cor da linha */
+  padding-left: 2em; /* dá espaço depois da linha */
+  display: flex;
+  flex-direction: column;
+}
+
+.second-content h1{
+    margin-bottom: 1em;
+}
+
+.information {
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+}
+
+.calculation {
+  justify-content: start;
+}
